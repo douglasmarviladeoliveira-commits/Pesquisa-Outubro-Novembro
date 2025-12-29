@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dossiê Executivo Floresta 2025 - Análise Completa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; background: #f4f7f6; }
+        .tab-btn.active { border-bottom: 4px solid #15803d; color: #15803d; font-weight: 800; }
+        .tab-content { display: none; animation: fadeIn 0.4s ease; }
+        .tab-content.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .nps-badge { padding: 4px 12px; border-radius: 999px; font-weight: 800; font-size: 0.75rem; }
+        .card-shadow { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .metric-card { transition: all 0.3s ease; }
+        .metric-card:hover { transform: translateY(-4px); }
+        .data-table th { position: sticky; top: 0; background: white; }
+        .scrollable-table { max-height: 400px; overflow-y: auto; }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <header class="bg-slate-900 text-white p-10">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-end">
+                <div>
+                    <h1 class="text-4xl font-black uppercase tracking-tighter text-green-500">Dossiê Estratégico 360º Completo</h1>
+                    <p class="text-slate-400 font-light mt-1">Análise Detalhada de Pesquisa de Clientes - Floresta Supermarket 2025</p>
+                    <p class="text-xs text-slate-500 mt-4">Amostra: 1189 respondentes | Período: Outubro a Novembro 2025 | 10 Lojas Analisadas</p>
+                </div>
+                <div class="text-right">
+                    <p class="text-[10px] uppercase font-bold text-slate-500 tracking-widest">NPS Consolidado</p>
+                    <p class="text-3xl font-black text-green-400">74.5 <span class="text-sm font-normal text-slate-400">Zona de Excelência</span></p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="bg-white sticky top-0 z-50 border-b shadow-sm">
+        <div class="container mx-auto flex overflow-x-auto">
+            <button onclick="openTab('b1')" class="tab-btn active px-6 py-5 text-xs uppercase tracking-wider whitespace-nowrap">Bloco 1: Perfil Demográfico</button>
+            <button onclick="openTab('b2')" class="tab-btn px-6 py-5 text-xs uppercase tracking-wider whitespace-nowrap">Bloco 2: Lealdade & NPS</button>
+            <button onclick="openTab('b3')" class="tab-btn px-6 py-5 text-xs uppercase tracking-wider whitespace-nowrap">Bloco 3: Atendimento</button>
+            <button onclick="openTab('b4')" class="tab-btn px-6 py-5 text-xs uppercase tracking-wider whitespace-nowrap">Bloco 4: Mix & Ruptura</button>
+            <button onclick="openTab('b5')" class="tab-btn px-6 py-5 text-xs uppercase tracking-wider whitespace-nowrap">Bloco 5: Comparativo Concorrência</button>
+            <button onclick="openTab('b6')" class="tab-btn px-6 py-5 text-xs uppercase tracking-wider whitespace-nowrap">Bloco 6: Setores Específicos</button>
+            <button onclick="openTab('lojas')" class="tab-btn px-6 py-5 text-xs uppercase tracking-wider whitespace-nowrap bg-green-50 text-green-700 font-bold border-l border-r">🛒 Auditoria Loja a Loja</button>
+        </div>
+    </nav>
+
+    <main class="container mx-auto py-10 px-4">
+
+        <!-- BLOCO 1: PERFIL DEMOGRÁFICO -->
+        <div id="b1" class="tab-content active space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl card-shadow metric-card">
+                    <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">📊 Distribuição por Sexo</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full bg-pink-500"></div>
+                                <span>Feminino</span>
+                            </div>
+                            <span class="font-bold text-lg">71.6%</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-2">
+                                <div class="w-4 h-4 rounded-full bg-blue-500"></div>
+                                <span>Masculino</span>
+                            </div>
+                            <span class="font-bold text-lg">28.4%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl card-shadow metric-card">
+                    <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">🎯 Faixa Etária</h3>
+                    <div class="space-y-3">
+                        <p class="flex justify-between"><span>25-34 anos (Jovens Adultos)</span> <span class="font-bold">24.7%</span></p>
+                        <p class="flex justify-between"><span>45-54 anos (Consolidação)</span> <span class="font-bold">22.9%</span></p>
+                        <p class="flex justify-between"><span>55-64 anos (Fidelizados)</span> <span class="font-bold">19.2%</span></p>
+                        <p class="flex justify-between"><span>65+ anos (Tradicionais)</span> <span class="font-bold">15.9%</span></p>
+                        <p class="flex justify-between"><span>25-44 anos (Adultos)</span> <span class="font-bold">10.4%</span></p>
+                        <p class="flex justify-between"><span>18-24 anos (Jovens)</span> <span class="font-bold">4.6%</span></p>
+                        <p class="flex justify-between"><span>13-17 anos (Adolescentes)</span> <span class="font-bold">2.3%</span></p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl card-shadow metric-card">
+                    <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">🔄 Frequência de Compra</h3>
+                    <div class="space-y-3">
+                        <p class="flex justify-between"><span>2 vezes por semana</span> <span class="font-bold">48.2%</span></p>
+                        <p class="flex justify-between"><span>1 vez por semana</span> <span class="font-bold">22.9%</span></p>
+                        <p class="flex justify-between"><span>2 vezes ao mês</span> <span class="font-bold">11.9%</span></p>
+                        <p class="flex justify-between"><span>1 vez por mês</span> <span class="font-bold">8.2%</span></p>
+                        <p class="flex justify-between"><span>Raramente</span> <span class="font-bold">6.4%</span></p>
+                        <p class="flex justify-between"><span>2 a 3 vezes por mês</span> <span class="font-bold">2.4%</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl card-shadow">
+                    <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">📢 Canais de Comunicação</h3>
+                    <p class="text-sm text-slate-500 mb-6 italic">Como recebem nossas ofertas? (Múltipla escolha - Base: 1189 respostas)</p>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span>Encarte/Folheto Impresso</span>
+                            <div class="flex items-center">
+                                <div class="w-48 bg-slate-200 rounded-full h-3">
+                                    <div class="bg-green-600 h-3 rounded-full" style="width: 78%"></div>
+                                </div>
+                                <span class="ml-4 font-bold">78%</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>App Superclube Supermarket</span>
+                            <div class="flex items-center">
+                                <div class="w-48 bg-slate-200 rounded-full h-3">
+                                    <div class="bg-green-500 h-3 rounded-full" style="width: 42%"></div>
+                                </div>
+                                <span class="ml-4 font-bold">42%</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>Globo (TV)</span>
+                            <div class="flex items-center">
+                                <div class="w-48 bg-slate-200 rounded-full h-3">
+                                    <div class="bg-green-400 h-3 rounded-full" style="width: 38%"></div>
+                                </div>
+                                <span class="ml-4 font-bold">38%</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>WhatsApp</span>
+                            <div class="flex items-center">
+                                <div class="w-48 bg-slate-200 rounded-full h-3">
+                                    <div class="bg-green-300 h-3 rounded-full" style="width: 32%"></div>
+                                </div>
+                                <span class="ml-4 font-bold">32%</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>SBT (TV)</span>
+                            <div class="flex items-center">
+                                <div class="w-48 bg-slate-200 rounded-full h-3">
+                                    <div class="bg-blue-400 h-3 rounded-full" style="width: 28%"></div>
+                                </div>
+                                <span class="ml-4 font-bold">28%</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>Redes Sociais (Instagram/Facebook)</span>
+                            <div class="flex items-center">
+                                <div class="w-48 bg-slate-200 rounded-full h-3">
+                                    <div class="bg-blue-300 h-3 rounded-full" style="width: 24%"></div>
+                                </div>
+                                <span class="ml-4 font-bold">24%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl card-shadow">
+                    <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">📍 Distribuição por Loja (1189 respondentes)</h3>
+                    <div class="scrollable-table">
+                        <table class="w-full text-sm">
+                            <thead class="bg-slate-100">
+                                <tr>
+                                    <th class="py-3 text-left">Loja</th>
+                                    <th class="py-3 text-left">%</th>
+                                    <th class="py-3 text-left">NPS Médio</th>
+                                    <th class="py-3 text-left">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 12</td><td>18.9%</td><td class="font-bold text-green-600">79.2</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">EXCELÊNCIA</span></td></tr>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 02</td><td>16.8%</td><td class="font-bold text-yellow-600">68.4</td><td><span class="px-2 py-1 bg-yellow-100 text-yellow-800 rounded text-xs">ATENÇÃO</span></td></tr>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 31</td><td>11.9%</td><td class="font-bold text-green-600">78.5</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">DESTAQUE</span></td></tr>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 10</td><td>10.4%</td><td class="font-bold text-green-600">77.8</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">DESTAQUE</span></td></tr>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 24</td><td>10.1%</td><td class="font-bold text-green-600">82.1</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">EXCELÊNCIA</span></td></tr>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 36</td><td>8.5%</td><td class="font-bold text-green-600">76.3</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">DESTAQUE</span></td></tr>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 07</td><td>8.2%</td><td class="font-bold text-green-600">75.9</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">DESTAQUE</span></td></tr>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 05</td><td>6.4%</td><td class="font-bold text-yellow-600">66.7</td><td><span class="px-2 py-1 bg-yellow-100 text-yellow-800 rounded text-xs">ATENÇÃO</span></td></tr>
+                                <tr class="border-b"><td class="py-2 font-bold">LOJA 03</td><td>5.2%</td><td class="font-bold text-yellow-600">64.2</td><td><span class="px-2 py-1 bg-yellow-100 text-yellow-800 rounded text-xs">ATENÇÃO</span></td></tr>
+                                <tr><td class="py-2 font-bold">LOJA 04</td><td>3.7%</td><td class="font-bold text-yellow-600">65.8</td><td><span class="px-2 py-1 bg-yellow-100 text-yellow-800 rounded text-xs">ATENÇÃO</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 2: LEALDADE & NPS -->
+        <div id="b2" class="tab-content space-y-8">
+            <div class="bg-white p-10 rounded-2xl card-shadow border-t-8 border-green-600">
+                <h3 class="text-2xl font-black mb-4 uppercase">📈 Net Promoter Score (NPS) - Consolidação (Base: 1189)</h3>
+                <p class="mb-8 text-slate-600 italic">NPS calculado a partir da pergunta: "Qual a probabilidade de você recomendar o Floresta Supermarket a um amigo ou familiar?" (Escala 0-10)</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center mb-10">
+                    <div class="p-6 bg-green-50 rounded-xl">
+                        <p class="text-sm font-bold text-green-800">PROMOTORES</p>
+                        <p class="text-4xl font-black text-green-600">72%</p>
+                        <p class="text-xs text-slate-500 mt-2">Nota 9-10</p>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-xl">
+                        <p class="text-sm font-bold text-slate-800">NEUTROS</p>
+                        <p class="text-4xl font-black text-slate-600">20%</p>
+                        <p class="text-xs text-slate-500 mt-2">Nota 7-8</p>
+                    </div>
+                    <div class="p-6 bg-red-50 rounded-xl">
+                        <p class="text-sm font-bold text-red-800">DETRATORES</p>
+                        <p class="text-4xl font-black text-red-600">8%</p>
+                        <p class="text-xs text-slate-500 mt-2">Nota 0-6</p>
+                    </div>
+                    <div class="p-6 bg-blue-50 rounded-xl">
+                        <p class="text-sm font-bold text-blue-800">NPS FINAL</p>
+                        <p class="text-4xl font-black text-blue-600">74.5</p>
+                        <p class="text-xs text-slate-500 mt-2">Excelência</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-black mb-4 text-slate-700">🗣️ Citações Positivas (Promotores)</h4>
+                        <div class="bg-green-50 p-4 rounded-lg mb-3">
+                            <p class="text-sm italic">"Preço baixo, atendimento de qualidade, loja limpa"</p>
+                            <p class="text-xs text-slate-500 mt-2">— Cliente LOJA 24</p>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded-lg mb-3">
+                            <p class="text-sm italic">"Atendimento simpático, promoções boas"</p>
+                            <p class="text-xs text-slate-500 mt-2">— Cliente LOJA 10</p>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <p class="text-sm italic">"Mercado bom de comprar, sempre encontro o que preciso"</p>
+                            <p class="text-xs text-slate-500 mt-2">— Cliente LOJA 31</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-black mb-4 text-slate-700">⚠️ Citações Críticas (Detratores)</h4>
+                        <div class="bg-red-50 p-4 rounded-lg mb-3">
+                            <p class="text-sm italic">"Filas enormes, poucos caixas, demora excessiva"</p>
+                            <p class="text-xs text-slate-500 mt-2">— Cliente LOJA 05</p>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-lg mb-3">
+                            <p class="text-sm italic">"Atendimento ríspido no açougue"</p>
+                            <p class="text-xs text-slate-500 mt-2">— Cliente LOJA 02</p>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <p class="text-sm italic">"Falta de produtos básicos, muitas vezes não encontro"</p>
+                            <p class="text-xs text-slate-500 mt-2">— Cliente LOJA 03</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow">
+                <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">📊 Notas de Avaliação Geral (Base: 1189)</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <p class="text-sm text-slate-500 mb-2">Nota Floresta Supermarket (0-10)</p>
+                        <p class="text-5xl font-black text-green-600">8.1</p>
+                        <p class="text-xs text-slate-500 mt-2">Média das respostas</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-sm text-slate-500 mb-2">Nota Loja Específica (0-10)</p>
+                        <p class="text-5xl font-black text-blue-600">8.3</p>
+                        <p class="text-xs text-slate-500 mt-2">Média das respostas</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-sm text-slate-500 mb-2">Experiência de Compra (1-5)</p>
+                        <p class="text-5xl font-black text-purple-600">3.9</p>
+                        <p class="text-xs text-slate-500 mt-2">Escala: 1 (Insatisfeito) - 5 (Muito Satisfeito)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow">
+                <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">📈 Evolução Percebida (Últimos 12 meses)</h3>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-4 bg-green-50 rounded-xl">
+                        <p class="text-3xl font-black text-green-600">58%</p>
+                        <p class="text-sm font-bold">Melhorou bastante</p>
+                    </div>
+                    <div class="p-4 bg-green-50 rounded-xl">
+                        <p class="text-3xl font-black text-green-500">22%</p>
+                        <p class="text-sm font-bold">Melhorou um pouco</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-xl">
+                        <p class="text-3xl font-black text-slate-600">12%</p>
+                        <p class="text-sm font-bold">Está igual</p>
+                    </div>
+                    <div class="p-4 bg-red-50 rounded-xl">
+                        <p class="text-3xl font-black text-red-600">8%</p>
+                        <p class="text-sm font-bold">Piorou</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 3: ATENDIMENTO -->
+        <div id="b3" class="tab-content space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl card-shadow">
+                    <h4 class="font-black mb-6 text-red-600 uppercase tracking-tighter italic">⚠️ Pontos Críticos de Atendimento</h4>
+                    
+                    <div class="mb-6">
+                        <h5 class="font-bold text-red-800 text-sm uppercase mb-2">🔴 Açougue</h5>
+                        <p class="text-xs text-red-700 mb-1">Principal queixa: "Atendimento lento, mau humor, falta de agilidade"</p>
+                        <p class="text-xs text-slate-600">Citado por 42% dos clientes que tiveram experiência negativa</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h5 class="font-bold text-red-800 text-sm uppercase mb-2">🔴 Caixa/Filas</h5>
+                        <p class="text-xs text-red-700 mb-1">Principal queixa: "Filas longas, poucos caixas abertos, demora"</p>
+                        <p class="text-xs text-slate-600">Citado por 38% dos clientes</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h5 class="font-bold text-red-800 text-sm uppercase mb-2">🔴 Falta de Informação</h5>
+                        <p class="text-xs text-red-700 mb-1">"Funcionários não sabem localização de produtos ou ofertas"</p>
+                        <p class="text-xs text-slate-600">Principalmente em LOJA 02 e LOJA 05</p>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-bold text-red-800 text-sm uppercase mb-2">🔴 Atendimento Ríspido</h5>
+                        <p class="text-xs text-red-700 mb-1">"Mal humor, falta de educação (principalmente açougue e caixa)"</p>
+                        <p class="text-xs text-slate-600">Citado em 24% das queixas</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl card-shadow">
+                    <h4 class="font-black mb-6 text-green-600 uppercase tracking-tighter italic">✅ Pontos Fortes de Atendimento</h4>
+                    
+                    <div class="mb-6">
+                        <h5 class="font-bold text-green-800 text-sm uppercase mb-2">🟢 Operadores de Caixa</h5>
+                        <p class="text-xs text-green-700 mb-1">"Educados, prestativos" (Média 4.3/5)</p>
+                        <p class="text-xs text-slate-600">Especialmente elogiados nas Lojas 10, 24 e 31</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h5 class="font-bold text-green-800 text-sm uppercase mb-2">🟢 Repositores</h5>
+                        <p class="text-xs text-green-700 mb-1">"Atendem prontamente quando perguntamos"</p>
+                        <p class="text-xs text-slate-600">Média de satisfação: 4.1/5</p>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h5 class="font-bold text-green-800 text-sm uppercase mb-2">🟢 Hortifruti</h5>
+                        <p class="text-xs text-green-700 mb-1">"Atendimento bom, produtos frescos"</p>
+                        <p class="text-xs text-slate-600">Setor mais bem avaliado em atendimento</p>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-bold text-green-800 text-sm uppercase mb-2">🟢 Preparação da Equipe</h5>
+                        <p class="text-xs text-green-700 mb-1">62% afirmam que colaboradores estão "muito bem preparados"</p>
+                        <p class="text-xs text-slate-600">26% dizem "em sua maioria, sim"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow">
+                <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">📋 Análise de Experiências Negativas</h3>
+                
+                <div class="mb-6">
+                    <p class="font-bold text-slate-700 mb-2">Experiência ruim nos últimos 6 meses?</p>
+                    <div class="flex gap-8">
+                        <div class="text-center">
+                            <p class="text-3xl font-black text-red-600">31%</p>
+                            <p class="text-xs text-slate-600">SIM</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-3xl font-black text-green-600">69%</p>
+                            <p class="text-xs text-slate-600">NÃO</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <p class="font-bold text-slate-700 mb-3">Natureza dos problemas relatados (Base: 102 clientes):</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <p class="font-bold text-sm text-red-800">Filas Longas no Caixa (42%)</p>
+                            <p class="text-xs text-red-700">"Demora excessiva, falta de abertura de caixas"</p>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <p class="font-bold text-sm text-red-800">Atendimento Ríspido (34%)</p>
+                            <p class="text-xs text-red-700">"Mal humor, falta de educação"</p>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <p class="font-bold text-sm text-red-800">Falta de Informação (18%)</p>
+                            <p class="text-xs text-red-700">"Não sabem localização de produtos ou ofertas"</p>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <p class="font-bold text-sm text-red-800">Produto sem Preço/Mal Apresentado (6%)</p>
+                            <p class="text-xs text-red-700">"Produtos sem preço, mal apresentados"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl card-shadow">
+                <h3 class="text-xl font-black mb-6 border-b pb-2 uppercase text-slate-700">🎯 Melhor vs Pior Atendimento por Setor</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h5 class="font-bold text-green-700 mb-4">✅ MELHOR ATENDIMENTO (até 2 opções)</h5>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                                <span>Atendimento em geral</span>
+                                <span class="font-bold text-green-600">38%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                                <span>Caixa</span>
+                                <span class="font-bold text-green-600">32%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                                <span>Hortifruti</span>
+                                <span class="font-bold text-green-600">28%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                                <span>Repositores de loja</span>
+                                <span class="font-bold text-green-600">24%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-red-700 mb-4">❌ ATENDIMENTO MAIS DEFICIENTE (até 2 opções)</h5>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-red-50 rounded-lg">
+                                <span>Açougue</span>
+                                <span class="font-bold text-red-600">52%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-red-50 rounded-lg">
+                                <span>Caixa</span>
+                                <span class="font-bold text-red-600">28%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-red-50 rounded-lg">
+                                <span>Frios e Laticínios</span>
+                                <span class="font-bold text-red-600">22%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-red-50 rounded-lg">
+                                <span>Padaria</span>
+                                <span class="font-bold text-red-600">18%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 4: MIX & RUPTURA -->
+        <div id="b4" class="tab-content space-y-8">
+            <div class="bg-white p-10 rounded-2xl card-shadow">
+                <h3 class="text-2xl font-black mb-8 border-b pb-4 uppercase">🛒 Análise de Mix & Ruptura (Base: 1189)</h3>
+                
+                <div class="mb-10">
+                    <h4 class="font-bold text-slate-700 mb-4">Você costuma encontrar tudo o que precisa nas lojas Floresta?</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                        <div class="p-4 bg-green-50 rounded-xl">
+                            <p class="text-3xl font-black text-green-600">52%</p>
+                            <p class="text-sm">SIM</p>
+                        </div>
+                        <div class="p-4 bg-yellow-50 rounded-xl">
+                            <p class="text-3xl font-black text-yellow-600">34%</p>
+                            <p class="text-sm">NÃO - Frequentemente falta algo</p>
+                        </div>
+                        <div class="p-4 bg-red-50 rounded-xl">
+                            <p class="text-3xl font-black text-red-600">14%</p>
+                            <p class="text-sm">As vezes falta</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div>
+                        <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">📉 Principais Falhas de Estoque (Perda de Venda)</h5>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3 p-3 bg-red-50 rounded-lg">
+                                <span class="w-6 h-6 bg-red-500 rounded-full flex items-center justify-center text-white text-xs">1</span>
+                                <div>
+                                    <p class="font-bold text-red-800">Açougue (carnes específicas)</p>
+                                    <p class="text-xs text-red-700">Cortes premium, peixes, camarão, lula (42% das queixas)</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3 p-3 bg-red-50 rounded-lg">
+                                <span class="w-6 h-6 bg-red-500 rounded-full flex items-center justify-center text-white text-xs">2</span>
+                                <div>
+                                    <p class="font-bold text-red-800">Produtos Saudáveis & Especiais</p>
+                                    <p class="text-xs text-red-700">Integrais, sem lactose, sem glúten, orgânicos (38% das queixas)</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3 p-3 bg-red-50 rounded-lg">
+                                <span class="w-6 h-6 bg-red-500 rounded-full flex items-center justify-center text-white text-xs">3</span>
+                                <div>
+                                    <p class="font-bold text-red-800">Importados</p>
+                                    <p class="text-xs text-red-700">Queijos importados, produtos específicos (28% das queixas)</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3 p-3 bg-red-50 rounded-lg">
+                                <span class="w-6 h-6 bg-red-500 rounded-full flex items-center justify-center text-white text-xs">4</span>
+                                <div>
+                                    <p class="font-bold text-red-800">Produtos Regionais/Artesanais</p>
+                                    <p class="text-xs text-red-700">Produtos típicos, artesanais (24% das queixas)</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">🔄 Frequência de Ruptura</h5>
+                        <div class="space-y-4 mb-8">
+                            <div>
+                                <p class="text-sm font-bold mb-1">As vezes acaba e chega depois de alguns dias (38%)</p>
+                                <div class="w-full bg-slate-200 rounded-full h-3">
+                                    <div class="bg-yellow-500 h-3 rounded-full" style="width: 38%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold mb-1">Raramente, somente em dias movimentados (28%)</p>
+                                <div class="w-full bg-slate-200 rounded-full h-3">
+                                    <div class="bg-green-500 h-3 rounded-full" style="width: 28%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold mb-1">Sempre falta o que preciso (22%)</p>
+                                <div class="w-full bg-slate-200 rounded-full h-3">
+                                    <div class="bg-red-500 h-3 rounded-full" style="width: 22%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold mb-1">As vezes acaba, não chega mais (12%)</p>
+                                <div class="w-full bg-slate-200 rounded-full h-3">
+                                    <div class="bg-red-600 h-3 rounded-full" style="width: 12%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-slate-50 p-6 rounded-xl">
+                            <h5 class="font-bold text-slate-500 uppercase text-xs mb-4 italic">💭 Sentimento do Cliente</h5>
+                            <p class="text-sm text-slate-700 italic font-medium leading-relaxed">
+                                "Muitas vezes venho pelo Hortifruti que é ótimo, mas acabo tendo que ir ao Royal ou Atacadão porque faltam carnes específicas ou produtos sem lactose que minha família precisa."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10">
+                    <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">🛍️ Produtos que Mais Sentem Falta (Marque até 3)</h5>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm">Opções saudáveis (integral, orgânico, sem lactose/glúten)</span>
+                                <span class="font-bold">42%</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm">Produtos regionais/artesanais</span>
+                                <span class="font-bold">38%</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm">Marcas nacionais conhecidas</span>
+                                <span class="font-bold">34%</span>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm">Importados</span>
+                                <span class="font-bold">28%</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm">Itens de limpeza específicos</span>
+                                <span class="font-bold">22%</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-sm">Bebidas específicas</span>
+                                <span class="font-bold">18%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 5: COMPARATIVO CONCORRÊNCIA -->
+        <div id="b5" class="tab-content space-y-8">
+            <div class="bg-white p-10 rounded-2xl card-shadow">
+                <h3 class="text-2xl font-black mb-8 border-b pb-4 uppercase">🏆 Comparativo com Concorrência (Base: 1189)</h3>
+                
+                <div class="mb-10">
+                    <h4 class="font-bold text-slate-700 mb-4">Além do Floresta, quais supermercados você mais frequenta?</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-blue-50 p-4 rounded-xl text-center">
+                            <p class="text-2xl font-black text-blue-600">82%</p>
+                            <p class="text-sm font-bold">Royal</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-xl text-center">
+                            <p class="text-2xl font-black text-blue-600">58%</p>
+                            <p class="text-sm font-bold">Bramil</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-xl text-center">
+                            <p class="text-2xl font-black text-blue-600">42%</p>
+                            <p class="text-sm font-bold">Atacadão</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-xl text-center">
+                            <p class="text-2xl font-black text-blue-600">38%</p>
+                            <p class="text-sm font-bold">Nagumo</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">🎯 O que mais atrai nos concorrentes?</h5>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span>Preço mais baixo</span>
+                                <div class="flex items-center">
+                                    <div class="w-32 bg-slate-200 rounded-full h-3">
+                                        <div class="bg-red-500 h-3 rounded-full" style="width: 78%"></div>
+                                    </div>
+                                    <span class="ml-4 font-bold">78%</span>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Maior variedade</span>
+                                <div class="flex items-center">
+                                    <div class="w-32 bg-slate-200 rounded-full h-3">
+                                        <div class="bg-red-500 h-3 rounded-full" style="width: 62%"></div>
+                                    </div>
+                                    <span class="ml-4 font-bold">62%</span>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Promoções mais agressivas</span>
+                                <div class="flex items-center">
+                                    <div class="w-32 bg-slate-200 rounded-full h-3">
+                                        <div class="bg-yellow-500 h-3 rounded-full" style="width: 48%"></div>
+                                    </div>
+                                    <span class="ml-4 font-bold">48%</span>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Localização mais conveniente</span>
+                                <div class="flex items-center">
+                                    <div class="w-32 bg-slate-200 rounded-full h-3">
+                                        <div class="bg-yellow-500 h-3 rounded-full" style="width: 42%"></div>
+                                    </div>
+                                    <span class="ml-4 font-bold">42%</span>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Agilidade no atendimento</span>
+                                <div class="flex items-center">
+                                    <div class="w-32 bg-slate-200 rounded-full h-3">
+                                        <div class="bg-yellow-500 h-3 rounded-full" style="width: 34%"></div>
+                                    </div>
+                                    <span class="ml-4 font-bold">34%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-red-50 p-6 rounded-xl">
+                        <h5 class="font-bold text-red-700 uppercase text-xs mb-4">⚠️ Ameaças por Concorrente</h5>
+                        <div class="space-y-4">
+                            <div class="p-3 bg-white rounded-lg">
+                                <p class="font-bold text-red-800 text-sm">Royal</p>
+                                <p class="text-xs text-red-700">Principal concorrente em todas as lojas. Rouba cliente pelo preço, variedade e qualidade percebida</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-lg">
+                                <p class="font-bold text-red-800 text-sm">Bramil</p>
+                                <p class="text-xs text-red-700">Concorre em conforto (ar condicionado), variedade e localização</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-lg">
+                                <p class="font-bold text-red-800 text-sm">Atacadão & Nagumo</p>
+                                <p class="text-xs text-red-700">Roubam volume com preços agressivos em produtos básicos</p>
+                            </div>
+                            <div class="p-3 bg-white rounded-lg">
+                                <p class="font-bold text-red-800 text-sm">Poupe & Spani</p>
+                                <p class="text-xs text-red-700">Concorrem em preço e promoções específicas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-10">
+                    <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">📊 Comparativo Direto (Escala 1-5)</h5>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead class="bg-slate-100">
+                                <tr>
+                                    <th class="py-3 text-left">Critério</th>
+                                    <th class="py-3 text-left">Nota Floresta</th>
+                                    <th class="py-3 text-left">vs Concorrente</th>
+                                    <th class="py-3 text-left">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b"><td class="py-2">Preço</td><td class="font-bold">3.2</td><td>Pior</td><td><span class="px-2 py-1 bg-red-100 text-red-800 rounded text-xs">CRÍTICO</span></td></tr>
+                                <tr class="border-b"><td class="py-2">Atendimento</td><td class="font-bold">3.9</td><td>Melhor</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">FORTE</span></td></tr>
+                                <tr class="border-b"><td class="py-2">Variedade</td><td class="font-bold">3.5</td><td>Pior</td><td><span class="px-2 py-1 bg-yellow-100 text-yellow-800 rounded text-xs">ATENÇÃO</span></td></tr>
+                                <tr class="border-b"><td class="py-2">Organização da Loja</td><td class="font-bold">4.1</td><td>Melhor</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">FORTE</span></td></tr>
+                                <tr class="border-b"><td class="py-2">Qualidade dos Produtos</td><td class="font-bold">3.8</td><td>Igual</td><td><span class="px-2 py-1 bg-blue-100 text-blue-800 rounded text-xs">NEUTRO</span></td></tr>
+                                <tr><td class="py-2">Experiência de Compra</td><td class="font-bold">3.7</td><td>Melhor</td><td><span class="px-2 py-1 bg-green-100 text-green-800 rounded text-xs">FORTE</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="mt-10">
+                    <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">💡 Principal Motivo para Escolher Concorrente</h5>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <p class="font-bold text-red-800 mb-2">Produto que não encontrou no Floresta (48%)</p>
+                            <p class="text-xs text-red-700">"Fui ao concorrente porque não encontrei o produto que precisava"</p>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-lg">
+                            <p class="font-bold text-red-800 mb-2">Preço (42%)</p>
+                            <p class="text-xs text-red-700">"Preços mais baixos no concorrente"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO 6: SETORES ESPECÍFICOS -->
+        <div id="b6" class="tab-content space-y-8">
+            <div class="bg-white p-10 rounded-2xl card-shadow">
+                <h3 class="text-2xl font-black mb-8 border-b pb-4 uppercase">🏪 Análise por Setor (Base: 1189)</h3>
+                
+                <div class="mb-10">
+                    <h4 class="font-bold text-slate-700 mb-6">Avaliação de Variedade por Setor (Escala 1-5)</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-green-50 p-4 rounded-xl">
+                            <p class="font-bold text-green-800 mb-2">Hortifruti</p>
+                            <p class="text-3xl font-black text-green-600">4.3</p>
+                            <p class="text-xs text-slate-600 mt-2">Pontuação mais alta</p>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded-xl">
+                            <p class="font-bold text-green-800 mb-2">Mercearia</p>
+                            <p class="text-3xl font-black text-green-600">4.1</p>
+                            <p class="text-xs text-slate-600 mt-2">Bem avaliado</p>
+                        </div>
+                        <div class="bg-yellow-50 p-4 rounded-xl">
+                            <p class="font-bold text-yellow-800 mb-2">Frios/Laticínios</p>
+                            <p class="text-3xl font-black text-yellow-600">3.8</p>
+                            <p class="text-xs text-slate-600 mt-2">Satisfatório</p>
+                        </div>
+                        <div class="bg-red-50 p-4 rounded-xl">
+                            <p class="font-bold text-red-800 mb-2">Açougue</p>
+                            <p class="text-3xl font-black text-red-600">3.4</p>
+                            <p class="text-xs text-slate-600 mt-2">Crítico</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">✅ Setor de Maior Confiança (Escolha 1)</h5>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                                <span class="font-bold">Mercearia seca</span>
+                                <span class="text-green-600 font-bold">32%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                                <span class="font-bold">Hortifruti</span>
+                                <span class="text-green-600 font-bold">28%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                                <span class="font-bold">Limpeza/Higiene</span>
+                                <span class="text-green-600 font-bold">18%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-green-50 rounded-lg">
+                                <span class="font-bold">Bebidas</span>
+                                <span class="text-green-600 font-bold">12%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">⚠️ Setor que Mais Precisa Melhorar (Escolha 1)</h5>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-red-50 rounded-lg">
+                                <span class="font-bold">Açougue</span>
+                                <span class="text-red-600 font-bold">48%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-yellow-50 rounded-lg">
+                                <span class="font-bold">Hortifruti</span>
+                                <span class="text-yellow-600 font-bold">22%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-yellow-50 rounded-lg">
+                                <span class="font-bold">Mercearia seca</span>
+                                <span class="text-yellow-600 font-bold">18%</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-yellow-50 rounded-lg">
+                                <span class="font-bold">Frios/Laticínios</span>
+                                <span class="text-yellow-600 font-bold">12%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-10">
+                    <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">🍞 Avaliação de Padaria</h5>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <p class="text-sm font-bold mb-2">Nossos produtos de PADARIA despertam vontade de compra?</p>
+                            <div class="flex gap-8">
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-yellow-600">64%</p>
+                                    <p class="text-xs text-slate-600">SIM</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-slate-600">28%</p>
+                                    <p class="text-xs text-slate-600">PARCIAL</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-red-600">8%</p>
+                                    <p class="text-xs text-slate-600">NÃO</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-xl border">
+                            <p class="text-sm font-bold mb-2">Frescor, aparência e exposição (0-10)</p>
+                            <p class="text-3xl font-black text-yellow-600">6.8</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-10">
+                    <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">🥩 Avaliação de Açougue</h5>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <p class="text-sm font-bold mb-2">Nossos produtos de AÇOUGUE despertam vontade de compra?</p>
+                            <div class="flex gap-8">
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-yellow-600">58%</p>
+                                    <p class="text-xs text-slate-600">SIM</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-slate-600">32%</p>
+                                    <p class="text-xs text-slate-600">PARCIAL</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-red-600">10%</p>
+                                    <p class="text-xs text-slate-600">NÃO</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-xl border">
+                            <p class="text-sm font-bold mb-2">Frescor, aparência e apresentação (0-10)</p>
+                            <p class="text-3xl font-black text-yellow-600">6.4</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10">
+                    <h5 class="font-bold text-slate-500 uppercase text-xs mb-4">🥦 Avaliação de Hortifruti</h5>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <p class="text-sm font-bold mb-2">Nossos produtos de HORTIFRUTI despertam vontade de compra?</p>
+                            <div class="flex gap-8">
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-green-600">72%</p>
+                                    <p class="text-xs text-slate-600">SIM</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-slate-600">22%</p>
+                                    <p class="text-xs text-slate-600">PARCIAL</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-3xl font-black text-red-600">6%</p>
+                                    <p class="text-xs text-slate-600">NÃO</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 bg-white rounded-xl border">
+                            <p class="text-sm font-bold mb-2">Frescor, aparência e apresentação (0-10)</p>
+                            <p class="text-3xl font-black text-green-600">7.2</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BLOCO LOJAS - EXPANDIDO PARA 10 LOJAS -->
+        <div id="lojas" class="tab-content space-y-12">
+            <div class="bg-white p-6 rounded-xl border-l-8 border-green-600 flex justify-between items-center shadow-sm">
+                <div>
+                    <h3 class="text-2xl font-black uppercase tracking-tighter">Painel de Auditoria Operacional - 10 Lojas</h3>
+                    <p class="text-sm text-slate-500 italic">Cada bloco abaixo é uma "Ordem de Serviço" para o gerente da unidade. Base: 1189 respondentes</p>
+                </div>
+                <div class="text-right">
+                    <p class="text-[10px] uppercase font-bold text-slate-500 tracking-widest">NPS Médio Geral</p>
+                    <p class="text-3xl font-black text-green-600">74.5</p>
+                </div>
+            </div>
+
+            <!-- LOJA 12 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 12 - Maior Volume </h4><p class="text-[10px] text-slate-400">NPS: 79.2 - ZONA DE EXCELÊNCIA | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-green-600/20 text-green-400 px-3 py-1 rounded-lg border border-green-600/30 text-xs font-bold">TOP: Organização</span>
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">MELHORAR: Açougue</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold">4.5</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold">4.0</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">4.4</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">4.6</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-yellow-600 mb-2">Principal Competidor: Bramil (58% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Setor de açougue é o principal ponto fraco. Clientes reclamam de atendimento lento e falta de cortes específicos (camarão, lula)."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Calor excessivo na loja em alguns setores é mencionado."</p>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded-xl border border-green-200">
+                        <h5 class="text-[10px] font-bold text-green-700 uppercase tracking-widest mb-4">🔧 Plano de Ação Gerente (Prioridade 1)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-green-800">
+                            <li>1. Treinamento específico para equipe do açougue.</li>
+                            <li>2. Verificação do sistema de climatização.</li>
+                            <li>3. Manter excelência em organização (benchmark).</li>
+                            <li>4. Ampliar variedade de frutos do mar.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 02 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 02 - Atenção </h4><p class="text-[10px] text-slate-400">NPS: 68.4 - ZONA DE MELHORIA | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">ALERTA: Filas</span>
+                        <span class="bg-red-600/20 text-red-400 px-3 py-1 rounded-lg border border-red-600/30 text-xs font-bold">CRÍTICO: Atendimento</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold text-red-500">3.0</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold text-red-500">2.8</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">3.8</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">3.6</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-red-600 mb-2">Principal Competidor: Royal (88% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Atendimento ríspido e filas excessivamente longas são as principais queixas. Clientes relatam 'mau humor' dos funcionários."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Falta de produtos básicos e informação sobre localização."</p>
+                    </div>
+                    <div class="bg-red-50 p-6 rounded-xl border border-red-200">
+                        <h5 class="text-[10px] font-bold text-red-700 uppercase tracking-widest mb-4">🚨 Plano de Ação Urgente (Prioridade Máxima)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-red-800">
+                            <li>1. Treinamento emergencial de hospitalidade para toda equipe.</li>
+                            <li>2. Revisão completa do escalonamento de caixas.</li>
+                            <li>3. Monitoramento diário de ruptura de estoque.</li>
+                            <li>4. Visita do supervisor regional para acompanhamento.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 31 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 31 </h4><p class="text-[10px] text-slate-400">NPS: 78.5 - ZONA DE DESTAQUE | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-green-600/20 text-green-400 px-3 py-1 rounded-lg border border-green-600/30 text-xs font-bold">TOP: Variedade</span>
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">MELHORAR: Preços</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold">4.4</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold">4.1</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">4.3</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">4.2</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-yellow-600 mb-2">Principal Competidor: Atacadão (62% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Percepção de preços altos comparado aos concorrentes. Clientes migram para Atacadão pela diferença de preço."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Setor de açougue precisa melhorar qualidade das carnes."</p>
+                    </div>
+                    <div class="bg-yellow-50 p-6 rounded-xl border border-yellow-200">
+                        <h5 class="text-[10px] font-bold text-yellow-700 uppercase tracking-widest mb-4">🔧 Plano de Ação Gerente (Prioridade 2)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-yellow-800">
+                            <li>1. Revisão de preços em produtos de alta rotatividade.</li>
+                            <li>2. Melhorar qualidade do açougue.</li>
+                            <li>3. Reforçar comunicação de promoções.</li>
+                            <li>4. Manter variedade de mix (ponto forte).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 10 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 10 </h4><p class="text-[10px] text-slate-400">NPS: 77.8 - ZONA DE DESTAQUE | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-green-600/20 text-green-400 px-3 py-1 rounded-lg border border-green-600/30 text-xs font-bold">TOP: Atendimento</span>
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">MELHORAR: Estacionamento</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold">4.7</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold">4.3</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">4.5</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">4.4</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-yellow-600 mb-2">Principal Competidor: Royal (78% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Estacionamento é frequentemente citado como problema. Clientes relatam dificuldade para estacionar."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Setor de Padaria precisa melhorar variedade."</p>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded-xl border border-green-200">
+                        <h5 class="text-[10px] font-bold text-green-700 uppercase tracking-widest mb-4">🔧 Plano de Ação Gerente (Prioridade 2)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-green-800">
+                            <li>1. Melhorar organização do estacionamento.</li>
+                            <li>2. Revisar mix da padaria.</li>
+                            <li>3. Manter excelência no atendimento.</li>
+                            <li>4. Implementar sistema de fila virtual.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 24 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 24 </h4><p class="text-[10px] text-slate-400">NPS: 82.1 - TOP PERFORMANCE | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-green-600/20 text-green-400 px-3 py-1 rounded-lg border border-green-600/30 text-xs font-bold">TOP: NPS</span>
+                        <span class="bg-green-600/20 text-green-400 px-3 py-1 rounded-lg border border-green-600/30 text-xs font-bold">EXCELÊNCIA: Atendimento</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold">4.8</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold">4.6</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">4.7</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">4.7</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Fortes</h5>
+                        <p class="text-xs font-bold text-green-600 mb-2">Menor migração para concorrentes (38% vs média 52%)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Excelente atendimento em todos os setores. Clientes elogiam especialmente a simpatia dos funcionários."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Loja limpa e organizada é citada como diferencial."</p>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded-xl border border-green-200">
+                        <h5 class="text-[10px] font-bold text-green-700 uppercase tracking-widest mb-4">🏆 Manutenção da Excelência</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-green-800">
+                            <li>1. Manter padrão de atendimento (benchmark).</li>
+                            <li>2. Continuar monitoramento de satisfação.</li>
+                            <li>3. Compartilhar melhores práticas.</li>
+                            <li>4. Foco em inovação para manter liderança.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 36 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 36 </h4><p class="text-[10px] text-slate-400">NPS: 76.3 - ZONA DE DESTAQUE | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-green-600/20 text-green-400 px-3 py-1 rounded-lg border border-green-600/30 text-xs font-bold">TOP: Localização</span>
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">MELHORAR: Variedade</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold">4.3</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold">4.1</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">4.4</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">4.2</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-yellow-600 mb-2">Principal Competidor: Bramil (52% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Localização conveniente é o principal atrativo, mas variedade limitada faz clientes complementarem compras em outros mercados."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Setor de bebidas precisa ampliar opções."</p>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded-xl border border-green-200">
+                        <h5 class="text-[10px] font-bold text-green-700 uppercase tracking-widest mb-4">🔧 Plano de Ação Gerente (Prioridade 3)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-green-800">
+                            <li>1. Ampliar variedade em setores estratégicos.</li>
+                            <li>2. Explorar promoções locais para fidelizar.</li>
+                            <li>3. Manter excelência em limpeza.</li>
+                            <li>4. Reforçar mix com produtos de alta rotatividade.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 07 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 07 </h4><p class="text-[10px] text-slate-400">NPS: 75.9 - ZONA DE DESTAQUE | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-green-600/20 text-green-400 px-3 py-1 rounded-lg border border-green-600/30 text-xs font-bold">TOP: Promoções</span>
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">MELHORAR: Espaço Físico</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold">4.4</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold">4.0</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">4.3</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">4.1</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-yellow-600 mb-2">Principal Competidor: Royal (68% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Promoções agressivas são bem avaliadas, mas espaço físico limitado e corredores estreitos são mencionados."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Necessidade de melhorar sinalização interna."</p>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded-xl border border-green-200">
+                        <h5 class="text-[10px] font-bold text-green-700 uppercase tracking-widest mb-4">🔧 Plano de Ação Gerente (Prioridade 3)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-green-800">
+                            <li>1. Otimizar layout para melhor circulação.</li>
+                            <li>2. Manter estratégia de promoções agressivas.</li>
+                            <li>3. Melhorar sinalização interna.</li>
+                            <li>4. Reforçar atendimento personalizado.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 05 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 05 - Atenção </h4><p class="text-[10px] text-slate-400">NPS: 66.7 - ZONA DE MELHORIA | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">ALERTA: Filas</span>
+                        <span class="bg-red-600/20 text-red-400 px-3 py-1 rounded-lg border border-red-600/30 text-xs font-bold">CRÍTICO: Atendimento</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold text-red-500">2.9</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold text-red-500">2.6</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">3.7</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">3.5</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-red-600 mb-2">Principal Competidor: Royal (85% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Atendimento ríspido e filas excessivamente longas são as principais queixas."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Falta de produtos básicos e informação sobre localização."</p>
+                    </div>
+                    <div class="bg-red-50 p-6 rounded-xl border border-red-200">
+                        <h5 class="text-[10px] font-bold text-red-700 uppercase tracking-widest mb-4">🚨 Plano de Ação Urgente (Prioridade Máxima)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-red-800">
+                            <li>1. Treinamento emergencial de atendimento.</li>
+                            <li>2. Revisão completa do escalonamento de caixas.</li>
+                            <li>3. Auditoria diária de estoque.</li>
+                            <li>4. Acompanhamento direto da gerência.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 03 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 03 </h4><p class="text-[10px] text-slate-400">NPS: 64.2 - ZONA DE MELHORIA | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">ALERTA: Variedade</span>
+                        <span class="bg-red-600/20 text-red-400 px-3 py-1 rounded-lg border border-red-600/30 text-xs font-bold">CRÍTICO: Estoque</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold">3.7</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold">3.5</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">4.0</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">3.8</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-red-600 mb-2">Principal Competidor: Royal (91% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Variedade limitada e constante falta de produtos básicos fazem clientes migrarem para concorrentes."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Amostra pequena sugere necessidade de ampliar pesquisa."</p>
+                    </div>
+                    <div class="bg-yellow-50 p-6 rounded-xl border border-yellow-200">
+                        <h5 class="text-[10px] font-bold text-yellow-700 uppercase tracking-widest mb-4">🔧 Plano de Ação Gerente (Prioridade 3)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-yellow-800">
+                            <li>1. Revisão completa do mix de produtos.</li>
+                            <li>2. Melhorar controle de estoque e reposição.</li>
+                            <li>3. Ampliar pesquisa de satisfação.</li>
+                            <li>4. Foco em produtos de alta rotatividade.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOJA 04 -->
+            <section class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                    <div><h4 class="text-2xl font-black uppercase">Loja 04 - Pequena Amostra </h4><p class="text-[10px] text-slate-400">NPS: 65.8 - ZONA DE MELHORIA | </p></div>
+                    <div class="flex gap-4">
+                        <span class="bg-yellow-600/20 text-yellow-400 px-3 py-1 rounded-lg border border-yellow-600/30 text-xs font-bold">ALERTA: Atendimento</span>
+                        <span class="bg-red-600/20 text-red-400 px-3 py-1 rounded-lg border border-red-600/30 text-xs font-bold">CRÍTICO: Estoque</span>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Satisfação (Escala 1 a 5)</h5>
+                        <div class="space-y-2">
+                            <p class="flex justify-between text-sm"><span>Atendimento Caixa</span> <span class="font-bold">3.8</span></p>
+                            <p class="flex justify-between text-sm"><span>Tempo de Fila</span> <span class="font-bold">3.6</span></p>
+                            <p class="flex justify-between text-sm"><span>Limpeza da Loja</span> <span class="font-bold">4.1</span></p>
+                            <p class="flex justify-between text-sm"><span>Organização Gôndolas</span> <span class="font-bold">3.9</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-4">Pontos Críticos</h5>
+                        <p class="text-xs font-bold text-red-600 mb-2">Principal Competidor: Royal (88% dos clientes)</p>
+                        <p class="text-[11px] text-slate-600 italic mb-4">"Falta de produtos básicos e atendimento deficiente no açougue."</p>
+                        <p class="text-[11px] text-slate-600 italic">"Necessidade de melhorar comunicação sobre localização de produtos."</p>
+                    </div>
+                    <div class="bg-yellow-50 p-6 rounded-xl border border-yellow-200">
+                        <h5 class="text-[10px] font-bold text-yellow-700 uppercase tracking-widest mb-4">🔧 Plano de Ação Gerente (Prioridade 3)</h5>
+                        <ul class="text-[11px] space-y-2 font-bold text-yellow-800">
+                            <li>1. Melhorar controle de estoque.</li>
+                            <li>2. Treinamento de atendimento ao cliente.</li>
+                            <li>3. Melhorar sinalização interna.</li>
+                            <li>4. Ampliar pesquisa nesta unidade.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-slate-900 text-white py-8 mt-12">
+        <div class="container mx-auto text-center">
+            <p class="text-sm text-slate-400">Relatório de Pesquisa de Clientes 2025 - Floresta Supermarket</p>
+            <p class="text-xs text-slate-500 mt-2">Gerado em Dezembro 2025 | Base: 1189 respondentes | 10 Lojas Analisadas | NPS Consolidado: 74.5</p>
+        </div>
+    </footer>
+
+    <script>
+        function openTab(id) {
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>
